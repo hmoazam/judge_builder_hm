@@ -1,0 +1,22 @@
+*conf*.json
+*logs.txt
+.DS_Store
+__pycache__
+.idea/
+.vscode/
+.env
+node_modules/
+client/node_modules/
+# Allow client/build for deployment (built files needed for Databricks Apps)
+client/build/*
+# !client/build/README.md
+.env.local
+.venv/
+.venv
+workshop.db
+*.db
+*.db.bootstrap.lock
+*.db-shm
+*.db-wal
+*.csv
+.databricks/
